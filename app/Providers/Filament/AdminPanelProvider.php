@@ -26,10 +26,12 @@ class AdminPanelProvider extends PanelProvider
         return $panel
             ->default()
             ->id('admin')
+            ->brandName("Admin Panel")
             ->path('admin')
             ->login()
             ->registration()
             ->authGuard('admin')
+            ->profile()
             ->colors([
                 'primary' => Color::Amber,
             ])
